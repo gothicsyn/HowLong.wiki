@@ -33,11 +33,17 @@
 * Inventory access controls
 * Inventory array to hold items
 * Ability to pick up items
+* Added ability to stack items
+#### Items
+* Flashlight Batteries
+* Door Key
 ### Fixed
 * Inventory slot placement
 * Inventory now uses and displays Pick Up Size instead of Max Stack Amount
+* Unstackable items will now use separate inventory slots
 ### Updated
 * File Structure, store assets are now kept in their own folder
 * gitignore file
 * Inventory Widgets to display items picked up
+* Bug where value always showed
 
