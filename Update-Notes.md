@@ -34,6 +34,8 @@
 * Inventory array to hold items
 * Ability to pick up items
 * Added ability to stack items
+* Added ability to use/drop items
+* Added item descriptions
 #### Items
 * Flashlight Batteries
 * Door Key
@@ -41,9 +43,18 @@
 * Inventory slot placement
 * Inventory now uses and displays Pick Up Size instead of Max Stack Amount
 * Unstackable items will now use separate inventory slots
+* Incorrect graphic displaying for pick ups
+* Pick ups no longer collide with the player
 ### Updated
 * File Structure, store assets are now kept in their own folder
 * gitignore file
 * Inventory Widgets to display items picked up
 * Bug where value always showed
+* Pick Up mechanics
+* Inventory Icons to reflect items
+## Version 0.0.3
+### Added
+### Fixed
+### Updated
+
 
