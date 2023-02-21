@@ -57,7 +57,7 @@
 * Ability to examine items
 * Ability to rotate items under examination
 * Added ability to add extra inventory
-####Items
+#### Items
 * MedKit
 ### Fixed
 * Inventory in background during examination
