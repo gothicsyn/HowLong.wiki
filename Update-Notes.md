@@ -54,7 +54,18 @@
 * Inventory Icons to reflect items
 ## Version 0.0.3
 ### Added
+* Ability to examine items
+* Ability to rotate items under examination
+* Added ability to add extra inventory
+####Items
+* MedKit
 ### Fixed
+* Inventory in background during examination
+* Bug where item descriptions we not displaying
+* Bug where examination widget reference was not set correctly
+* Bug where widget wouldn’t display on backpacks and wouldn’t allow collection. 
+* Bug where Medkit couldn’t be rotated under examination correctly. 
 ### Updated
-
-
+* Inventory menu 
+* Pick up prompt no longer visible through other objects or walls
+* Texture Streaming Size to 2000Mb
